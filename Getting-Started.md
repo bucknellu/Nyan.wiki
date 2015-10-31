@@ -1,0 +1,1 @@
+The best way to understand how Nyan works is digging into the `Samples` folder and run the projects. 
