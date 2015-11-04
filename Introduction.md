@@ -12,6 +12,8 @@ Going further: suppose you're interested to test a new database technology. Simp
 
 Dynamic contexts are cool, but one point that deserves attention is: are the new applications **really** fast? Or our hardware *zeitgeist* is able to hide this from us?
 
+Stack Overflow's implementation makes extensive use of static contexts. It's all about performance. We received this message and our attempt is to bring this performance effort into an accessible fashion.
+
 # Let's talk about Packages
 
 One of the main Nyan prerogatives is: if some component can be coupled into Nyan, Nyan should know how to identify it. 
