@@ -1,7 +1,7 @@
 **Prologue**
 * [[Introduction]]
 * [[Why Nyan?]]
-* [[Nyan Plugins]]
+* [[Nyan Modules]]
 * [[EF x Nyan]]
 * [[The MicroEntity class]]
 
