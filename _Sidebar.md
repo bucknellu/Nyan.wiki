@@ -15,7 +15,7 @@
 * [[Hello, Nyan!]]
 * [[Zero Configuration]]
 * [[REST, Nyan and you]]
-* [[Defining packages]]
+* [[Configuring packages]]
 
 **Advanced Nyantology**
 
