@@ -1,1 +1,15 @@
-Our logo is a cat. That trumps all but GitHub's OctoCat.
+# The Absolute Reason
+
+Our logo sports a cat. That trumps everything but GitHub's OctoCat.
+
+# The Relative Reason
+
+## lightweight
+
+## Feels like building with Lego
+
+## Performance
+
+## Flexibility
+
+## Production-Ready in 10 minutes
