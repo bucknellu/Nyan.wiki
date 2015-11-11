@@ -1,4 +1,4 @@
-Nyan comes with a few adapters for your stack needs:
+Nyan comes with quite a few adapters out of the box for your stack needs:
 
 * Cache
  * Memory
