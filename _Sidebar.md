@@ -12,8 +12,9 @@
 **Getting Started**
 
 * [[Hello, Nyan!]]
+* [[Development Tools]]
 * [[Zero Configuration]]
-* [[REST, Nyan and you]]
+* [[REST, Nyan and you!]]
 * [[Configuring packages]]
 
 **Advanced Nyantology**
