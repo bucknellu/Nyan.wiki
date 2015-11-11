@@ -2,7 +2,6 @@
 * [[Introduction]]
 * [[Why Nyan?]]
 * [[Nyan Modules]]
-* [[EF x Nyan]]
 * [[The MicroEntity class]]
 
 **Installation**
