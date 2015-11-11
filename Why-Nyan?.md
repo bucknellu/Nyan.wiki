@@ -1,0 +1,1 @@
+Our logo is a cat. That trumps all but GitHub's OctoCat.
