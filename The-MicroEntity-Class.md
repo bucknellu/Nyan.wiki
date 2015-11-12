@@ -37,3 +37,11 @@ One line should be good enough:
     var allUsers = User.Get();
 
 As we mentioned before, you will not need to instantiate anything. Just use it. Nyan will make the rest of the heavy job for you. 
+
+# Fair enough, but how can I select a record by a criteria?
+
+Well, if you like lambda predicates like us (following Linq, Entity Framework and so on), you'll like the way Nyan selects records based on a condition.
+
+In our console sample, we have something like this:
+
+    aListOfUsers = User.Where(x => x.id > 3000).ToList();
