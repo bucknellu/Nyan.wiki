@@ -18,7 +18,7 @@ Nowadays, the data component should be a discomplicated part of a system, but un
 
 Our challenge is to overcome these two reasons, and a third one:
 
- 3. ORM's have support with almost any database technology, but this can demand configuration, and this configuration is not simple that can seem.
+ - ORM's have support with almost any database technology, but this can demand configuration, and this configuration is not simple that it can seem.
 
 We don't want that our users lose lots of time and patience struggling with database configurations, so we packaged all these technologies in ready-to-use Nyan packages (see each link below for more information about the standard configuration of the corresponding package):
 
