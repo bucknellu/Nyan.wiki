@@ -21,5 +21,6 @@
 
 * [[Advanced Configurations]]
 * [[Create your own Adapter]]
+* [[Glossary, Terms and Jokes]]
 
 **Troubleshooting**
