@@ -22,7 +22,7 @@ Our challenge is to overcome these two reasons, and a third one:
 
 We don't want that our users lose lots of time and patience struggling with database configurations, so we packaged all these technologies in ready-to-use Nyan packages (see each link below for more information about the standard configuration of the corresponding package):
 
-* MySql
+* MySQL
 * Oracle
 * PostgreSQL
 * SQL Server Compact
@@ -30,6 +30,10 @@ We don't want that our users lose lots of time and patience struggling with data
 * Microsoft SQL Server
 
 # Encryption
+
+Suppose that you are developing a web system and would like to implement some level of encryption but you don't know where to start. 
+
+Well, we worry about you. Nyan has native encryption modules. At this moment, just one, but it's a good start:
 
 * AES/Rijndael
 
@@ -39,8 +43,14 @@ We don't want that our users lose lots of time and patience struggling with data
 
 # Log
 
+There are many ways to implement logs in your application. The most modern approaches use techniques like dependency injection to resolve a log provider instance at runtime. 
+
+Nyan takes another direction. As the Settings Container finds all dependencies that are registered in assembly references, at least one basic log engine is registered at application startup. But we like to take one more step further: it is desirable that our logging package can support multicast. We implemented the following packages that support it:
+
 * ZeroMQ
 
 # Web
+
+Nyan had its very development powering a Web API application. It's only fair that we provide some Web API package for you:
 
 * WebApi REST
