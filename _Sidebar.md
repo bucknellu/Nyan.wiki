@@ -14,7 +14,10 @@
 * [[Hello, Nyan!]]
 * [[Development Tools]]
 * [[Zero Configuration]]
-* [[REST, Nyan and you!]]
+* [[My first Nyan app]]
+ * [[Console + ORM]]
+ * [[WebApp + ORM + REST]]
+ * [[WebApp + OAuth]]
 * [[Configuring packages]]
 
 **Advanced Nyantology**
