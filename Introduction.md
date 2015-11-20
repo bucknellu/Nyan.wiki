@@ -8,6 +8,24 @@ Suppose you want to implement second-level caches in your system. It is known th
 
 Going further: suppose you want to test a new database technology. Simply switching the provider should be easy in theory, but depending of your choices you'll need to Google across errors and all types of unexpected situations. And that's just about Entity Framework issues. 
 
+# Motivation
+
+[The introduction of ZeroMQ](http://zguide.zeromq.org/page:all#Fixing-the-World) is a good place to start:
+
+> There have been many attempts to solve the challenge of connected code. There are thousands of IETF specifications, each solving part of the puzzle. For application developers, HTTP is perhaps the one solution to have been simple enough to work, but it arguably makes the problem worse by encouraging developers and architects to think in terms of big servers and thin, stupid clients.
+
+> So today people are still connecting applications using raw UDP and TCP, proprietary protocols, HTTP, and Websockets. It remains painful, slow, hard to scale, and essentially centralized. Distributed P2P architectures are mostly for play, not work. How many applications use Skype or Bittorrent to exchange data?
+
+> Which brings us back to the science of programming. To fix the world, we needed to do two things. One, to solve the general problem of "how to connect any code to any code, anywhere". Two, to wrap that up in the simplest possible building blocks that people could understand and use easily.
+
+> It sounds ridiculously simple. And maybe it is. That's kind of the whole point.
+
+First of all, yes, we **really** want to try to fix the world at some way. 
+
+Second, we want to be these "building blocks". We want that Nyan become a framework that "people could understand and use easily". 
+
+Third, we use ZeroMQ (see Messaging). 
+
 # Let's talk about Static Context
 
 Dynamic contexts are cool, but one point that deserves attention is: are the new applications **really** fast? Or our hardware *zeitgeist* is able to hide this from us?
