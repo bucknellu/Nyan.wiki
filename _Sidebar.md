@@ -2,7 +2,6 @@
 * [[Introduction]]
 * [[Why Nyan?]]
 * [[Nyan Modules]]
-* [[The MicroEntity class]]
 
 **Installation**
 
@@ -18,10 +17,12 @@
  * [[Console + ORM]]
  * [[WebApp + ORM + REST]]
  * [[WebApp + OAuth]]
+ * [[ASP.NET MVC + ORM]]
 * [[Configuring packages]]
 
 **Advanced Nyantology**
 
+* [[The MicroEntity class]]
 * [[Advanced Configurations]]
 * [[Create your own Adapter]]
 * [[Glossary, Terms and Jokes]]
