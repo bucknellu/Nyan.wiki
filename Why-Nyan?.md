@@ -1,6 +1,6 @@
 ## Lightweight
 
-Like a feather. Even the most simple machines can handle systems with ease.
+Like a feather. Even the most simple machines can handle Nyan-backed models with ease.
 
 ## Feels like building with Lego
 
@@ -20,4 +20,4 @@ Do you like monolithic architectures? Or n-layered architectures? No problem. We
 
 ## Production-Ready in 10 minutes
 
-Don't waste your time reading lots of tutorials and surfing in configuration files. Just install your stuff and play!
+Don't waste your time reading lots of tutorials and surfing in configuration files. Just pick some packages and play!
