@@ -11,7 +11,7 @@
 **Getting Started**
 
 * [[My first Nyan app]]
- * [[Hello, Nyan!]]
+ * [[Meow, World!]]
  * [[Console + Caching]]
  * [[WebApps]]
  * [[OAuth and Tokens]]
