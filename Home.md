@@ -5,3 +5,5 @@
 </p>
 
 Nyan is a lightweight .NET data service stack. Choose your topic from the sidebar on the right.
+
+(This is a work in progress - we still have some missing documentation pages. Check it out later for updates!)
