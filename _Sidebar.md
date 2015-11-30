@@ -10,15 +10,15 @@
 
 **Getting Started**
 
-* [[Hello, Nyan!]]
-* [[Development Tools]]
-* [[Zero Configuration]]
 * [[My first Nyan app]]
- * [[Console + ORM]]
- * [[WebApp + ORM + REST]]
- * [[WebApp + OAuth]]
+ * [[Hello, Nyan!]]
+ * [[Console + Caching]]
+ * [[WebApps]]
+ * [[OAuth and Tokens]]
  * [[ASP.NET MVC + ORM]]
-* [[Configuring packages]]
+* [[Configuring modules]]
+* [[Multiple databases]]
+* [[Multiple environments]]
 
 **Advanced Nyantology**
 
