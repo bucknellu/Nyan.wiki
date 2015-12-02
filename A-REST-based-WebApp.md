@@ -192,11 +192,15 @@ And now you see the 5 random records in all their JSON glory!
 
 Let's try to fetch a specific record - say, 3:
 
-`http://localhost:65235/data/users/3`
+```
+http://localhost:65235/data/users/3
+```
 
 The result:
 
-`{"id":3,"Name":"Napoleon","Surname":"Legros","isAdmin":false,"BirthDate":"2015-12-02T00:37:20.877"}`
+```
+{"id":3,"Name":"Napoleon","Surname":"Legros","isAdmin":false,"BirthDate":"2015-12-02T00:37:20.877"}`
+```
 
 Now hit the wipe endpoint, and try the main controller route again:
 
