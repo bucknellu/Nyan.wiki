@@ -157,5 +157,5 @@ That's all there is to it. Now Let's run the sample code provided - it'll wipe t
 Round 2 was 34.4880952380952 times faster than round 1.
 ```
 
-**34 times faster**. Keep that in mind if you have an application that is heavily read-based - you may benefit from a caching provider.
+**34 times faster**. Keep that in mind if you have an application that is heavily read-based - you may benefit from a caching provider. Also, records are purged from the cache after a while (5 minutes by default) or when they're modified.
 
