@@ -88,7 +88,7 @@ HTTP Error 403.14 - Forbidden
 The Web server is configured to not list the contents of this directory.
 ```
 
-That's to be expected; we didn't even create a index.html page. But, we we look at the logger window, we'll see this:
+That's to be expected; we didn't even create a index.html page. But, if we look at the logger window, we'll see this:
 
 ```console
     |\_/|
@@ -112,7 +112,7 @@ WebApi REST       : Routes registered.
               GET : data/users/{id}/{entityReference:alpha}
 ```
 
-See that little part at the end, `WebApi REST`? It indicates that the REST endpoints are actually available. By default, it was launched under IIS Express, so you may have a URL that looks like this: 
+See that little part at the end, `WebApi REST`? It indicates that the REST endpoints are actually available (and which HTTP verbs are supported.) By default, it was launched under IIS Express, so you may have a URL that looks like this: 
 
 `http://localhost:65235/`
 
