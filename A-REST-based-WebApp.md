@@ -83,6 +83,11 @@ This is enough to have your class exposed via a REST endpoint. Now, run the proj
 
 ...and see a catastrophic error page pop on your face!
 
+```
+HTTP Error 403.14 - Forbidden
+The Web server is configured to not list the contents of this directory.
+```
+
 That's to be expected; we didn't even create a index.html page. But, we we look at the logger window, we'll see this:
 
 ```console
