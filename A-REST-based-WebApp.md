@@ -75,6 +75,10 @@ public class UserController : MicroEntityWebApiController<User>
 }
 ```
 
+`MicroEntityWebApiController<>` is the class responsible for exposing a MicroEntity class (in this case, `User`) to the world via REST interface.
+
+`[RoutePrefix("data/users")]` behaves the same way as regular WebApi controllers - it maps a partial URL to methods from the class being managed.
+
 This is enough to have your class exposed via a REST endpoint. Now, run the project:
 
 ...and see a catastrophic error page pop on your face!
