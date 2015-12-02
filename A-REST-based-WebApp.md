@@ -3,7 +3,6 @@ If you are a Web Developer things should start to get really interesting. First,
 ##Setup
 
 - **Create a project**  
-  Since we want something quick and dirty, let's create a Console app:  
 `File > New > Project > ASP.NET Web Application`  
    Let's name it *NyanRESTWebAppSample*. It can be a completely blank App - Select the Empty template, no Authentication, uncheck any folder and core references that may be checked by default (Web Forms, MVC, Web API.) No Azure hosting as well. No place like `127.0.0.1`.
 
