@@ -128,7 +128,14 @@ Here's the initial numbers:
 ### Reading 100 records
 2889 ms - 34.6140533056421/s, 100 records fetched
 ```
-...which is kind of OK, I guess, for a Compact SQL database.
+...which is kind of OK, I guess, for a Compact SQL database receiving 100 individual SELECT statements.
+
+(Remember, you don't need to read records that way: You may use the Get() method without a parameter, which will cause the full table to be loaded and converted to objects. These are the numbers, if you're interested:)
+
+```console
+### Reading 100 records, full table
+230 ms - 434.782608695652/s, 100 records fetched
+```
 
 Let's try caching read entries now. In order to do so, You'll need to install a Cache provider. Since we're writing a stand-alone application, let's use a Memory cache.
 
