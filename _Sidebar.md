@@ -10,11 +10,9 @@
 
 **Getting Started**
 
-* [[My first Nyan app]]
+* [[My first Nyan apps]]
  * [[Meow, World!]]
- * [[Console + Caching]]
- * [[WebApps]]
- * [[OAuth and Tokens]]
+ * [[A REST based WebApp]]
  * [[ASP.NET MVC + ORM]]
 * [[Configuring modules]]
 * [[Multiple databases]]
