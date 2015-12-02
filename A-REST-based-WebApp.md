@@ -208,3 +208,5 @@ Now hit the wipe endpoint, and try the main controller route again:
 `http://localhost:65235/data/users/`
 
 And the records will be gone again.
+
+The main endpoint supports all standard REST methods via HTTP requests - `POST` and  `PUT` (which behaves similarly), `DELETE` and `GET`. They're equivalent to the Save(), Delete() and Get() MicroEntity methods.
