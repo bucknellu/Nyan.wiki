@@ -101,7 +101,7 @@ Nyan.Modules.Data.SQLCompact.SqlCompactDataAdapter: Rendering schema element nam
 NyanSample.Model.User : SqlCeConnection: [c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug\nyanSqlCompactStorage.sdf]
 NyanSample.Model.User : SqlCompactDataAdapter is checking database entities
 NyanSample.Model.User : Table [Users] not found.
-NyanSample.Model.User : Table [Users] created.```
+NyanSample.Model.User : Table [Users] created.
 ```
 
 **Wall of text hits you for 9001 damage!** Don't worry, though; the stack is very verbose by default in order to help you detect any boot-up issues. You can later fine tune the verbosity level. But, in short,
@@ -119,4 +119,36 @@ If that's what you see, congratulations! That means that the record you created 
 
 ##Caching##
 
-Ok, we now have a repository. But what about performance? [[We created a little test block here|Sample: Cached write/read]] that creates 100 records and then sequentially reads from the DB, by identifier.
+Ok, we now have a repository. But what about performance? [[We created a little test block here|Sample: Cached write/read]] that creates 100 records and then sequentially reads from the database, by identifier.
+
+Here's the initial numbers:
+```console
+### Creating 100 records
+4046 ms - 24.7157686604053/s
+### Reading 100 records
+2889 ms - 34.6140533056421/s, 100 records fetched
+```
+...which is kind of OK, I guess, for a Compact SQL database.
+
+Let's try caching read entries now. In order to do so, You'll need to install a Cache provider. Since we're writing a stand-alone application, let's use a Memory cache.
+
+Run the following command in the Package Manager Console:  
+`Install-Package Nyan.Modules.Cache.Memory`  
+
+For this sample to work, you'll also need to install Faker.Net.Portable - we use it to generate fake data:  
+`Install-Package Faker.Net.Portable`
+
+That's all there is to it. Now Let's run the sample code provided - it'll wipe the database, re-create 100 records, read them once (in order to populate the cache) and then try to read them again. Numbers follows:
+
+```console
+### Creating 100 records
+4076 ms - 24.5338567222767/s
+### Reading 100 records, round 1
+2897 ms - 34.5184673800483/s, 100 records fetched
+### Reading 100 records, round 2
+84 ms - 1190.47619047619/s, 100 records fetched
+Round 2 was 34.4880952380952 times faster than round 1.
+```
+
+**34 times faster**. Keep that in mind if you have an application that is heavily read-based - you may benefit from a caching provider.
+
