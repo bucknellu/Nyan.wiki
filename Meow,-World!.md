@@ -34,16 +34,18 @@ A basic data model consists of:
 
 In practice, it would look like this:
 
-    [MicroEntitySetup(TableName = "Users")]
-    public class User : MicroEntity<User>
-    {
-        [Key]
-        public int id { get; set; }
-        public string Name { get; set; }
-        public string Surname { get; set; }
-        public bool isAdmin { get; set; }
-        public DateTime? BirthDate { get; set; }
-    }
+```csharp
+[MicroEntitySetup(TableName = "Users")]
+public class User : MicroEntity<User>
+{
+    [Key]
+    public int id { get; set; }
+    public string Name { get; set; }
+    public string Surname { get; set; }
+    public bool isAdmin { get; set; }
+    public DateTime? BirthDate { get; set; }
+}
+```
 
 - **MicroEntity<<User>>** ties the User class to Nyan's micro-ORM engine, called MicroEntity.
 
@@ -59,17 +61,19 @@ Once you have this step done, let's proceed and...
 
 Since we created a Console app, open up the Program.cs file and type the following:
 
-    static void Main(string[] args)
-    {
-        var allUsers = User.Get(); //Press F9 to add a breakpoint here
+```csharp
+static void Main(string[] args)
+{
+    var allUsers = User.Get(); //Press F9 to add a breakpoint here
 
-        var newUser = new User //Press F9 to add another one here
-        {
-            Name = "Just",
-            Surname = "A Test",
-            isAdmin = true
-        }.Save();
-    }
+    var newUser = new User //Press F9 to add another one here
+    {
+        Name = "Just",
+        Surname = "A Test",
+        isAdmin = true
+    }.Save();
+}
+```
 
 Let's fire up our little project! Press `F5`. If you added the two breakpoints to the solution, you should now be stopped at the `allUsers` variable definition line. Press `F10` to let it run.
 
@@ -77,27 +81,28 @@ Let's fire up our little project! Press `F5`. If you added the two breakpoints t
 `allUsers | Count = 0`
 
 That means that the table was successfully created, and now it's waiting for data. Let's take a peek at the console output:  
-
-	   |\_/|
-	  >(o.O)<           Nyan 0.0.1.38510
-	  c(___)
-	Settings          : Nyan.Core.Settings.DefaultSettingsPackage
-	Cache             : Nyan.Core.Modules.Cache.NullCacheProvider
-	Environment       : Nyan.Core.Modules.Scope.DefaultScopeProvider
-	Log               : Nyan.Modules.Log.ZeroMQ.ZeroMqLogProvider
-	Encryption        : Nyan.Core.Modules.Encryption.NullEncryptionProvider
-	Authorization     : Nyan.Core.Modules.Identity.NullAuthorizationProvider
-	Global BundleType : Nyan.Modules.Data.SQLCompact.SqlCompactBundle
-	App Location      : c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug
-	App Data          : c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug
-	Stack status      : Operational
-	NyanSample.Model.User : INIT (Standard)
-	NyanSample.Model.User : Reading Connection bundle [SqlCompactBundle]
-	Nyan.Modules.Data.SQLCompact.SqlCompactDataAdapter: Rendering schema element names
-	NyanSample.Model.User : SqlCeConnection: [c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug\nyanSqlCompactStorage.sdf]
-	NyanSample.Model.User : SqlCompactDataAdapter is checking database entities
-	NyanSample.Model.User : Table [Users] not found.
-	NyanSample.Model.User : Table [Users] created.
+```console
+   |\_/|
+  >(o.O)<           Nyan 0.0.1.38510
+  c(___)
+Settings          : Nyan.Core.Settings.DefaultSettingsPackage
+Cache             : Nyan.Core.Modules.Cache.NullCacheProvider
+Environment       : Nyan.Core.Modules.Scope.DefaultScopeProvider
+Log               : Nyan.Modules.Log.ZeroMQ.ZeroMqLogProvider
+Encryption        : Nyan.Core.Modules.Encryption.NullEncryptionProvider
+Authorization     : Nyan.Core.Modules.Identity.NullAuthorizationProvider
+Global BundleType : Nyan.Modules.Data.SQLCompact.SqlCompactBundle
+App Location      : c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug
+App Data          : c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug
+Stack status      : Operational
+NyanSample.Model.User : INIT (Standard)
+NyanSample.Model.User : Reading Connection bundle [SqlCompactBundle]
+Nyan.Modules.Data.SQLCompact.SqlCompactDataAdapter: Rendering schema element names
+NyanSample.Model.User : SqlCeConnection: [c:\users\localuser\documents\visual studio 2015\Projects\NyanSample\NyanSample\bin\Debug\nyanSqlCompactStorage.sdf]
+NyanSample.Model.User : SqlCompactDataAdapter is checking database entities
+NyanSample.Model.User : Table [Users] not found.
+NyanSample.Model.User : Table [Users] created.```
+```
 
 **Wall of text hits you for 9001 damage!** Don't worry, though; the stack is very verbose by default in order to help you detect any boot-up issues. You can later fine tune the verbosity level. But, in short,
 
@@ -111,3 +116,7 @@ We reached the end of our code. Close the console, and run the project by pressi
 `allUsers | Count = 1`
 
 If that's what you see, congratulations! That means that the record you created on the previous session was successfully preserved on your (now slightly used) SQL Compact database.
+
+##Caching##
+
+Ok, we now have a repository. But what about performance? [[We created a little test block here|Sample: Cached write/read]] that creates 100 records and then sequentially reads from the DB, by identifier.
