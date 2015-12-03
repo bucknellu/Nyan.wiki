@@ -10,7 +10,7 @@
 
 **Getting Started**
 
-* [[My first Nyan apps]]
+* My first Nyan apps
  * [[Meow, World!]]
  * [[A REST based WebApp]]
  * [[ASP.NET MVC + ORM]]
