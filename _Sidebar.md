@@ -27,5 +27,6 @@
 
 **API Reference**
  * [[Nyan.Core]]
+ * [[Nyan.Module.Web.REST]]
 
 **Troubleshooting**
