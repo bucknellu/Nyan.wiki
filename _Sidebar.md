@@ -25,4 +25,7 @@
 * [[Create your own Adapter]]
 * [[Glossary, Terms and Jokes]]
 
+**API Reference**
+ * [[Nyan.Core]]
+
 **Troubleshooting**
