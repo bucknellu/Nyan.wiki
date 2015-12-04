@@ -15,7 +15,7 @@
  * [[A REST based WebApp]]
  * [[ASP.NET MVC + ORM]]
 * [[Configuring modules]]
- * [[A custom SettingsPackage]]
+ * [[CustomSettingsPackage]]
  * [[Multiple databases]]
  * [[Multiple environments]]
 
