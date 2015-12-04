@@ -15,8 +15,9 @@
  * [[A REST based WebApp]]
  * [[ASP.NET MVC + ORM]]
 * [[Configuring modules]]
-* [[Multiple databases]]
-* [[Multiple environments]]
+ * [[A custom SettingsPackage]]
+ * [[Multiple databases]]
+ * [[Multiple environments]]
 
 **Advanced Nyantology**
 
